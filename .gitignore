@@ -1,0 +1,118 @@
+# Large installable dependencies that can be downloaded/installed later
+ffmpeg-7.1.1-essentials_build/
+ffmpeg*/
+ffmpeg.zip
+ffmpeg.exe
+ffprobe.exe
+ffplay.exe
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Python cache and compiled files (AGGRESSIVE CLEANUP)
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.pyc
+*.egg-info/
+dist/
+build/
+
+# Development and debug files (SAFE TO REMOVE - can be regenerated)
+*debug*.py
+*test*.py
+*check*.py
+*verify*.py
+*demo*.py
+# Keep only essential test file
+!test_crossfade_in_action.py
+
+# Log files and temporary outputs (SAFE TO REMOVE)
+*.log
+logs/
+tmp/
+temp/
+api_test_results/
+final_videos/
+output/
+rendered/
+*.mp4.tmp
+*.wav.tmp
+tracked_files.txt
+
+# Generated test outputs and large files
+*_output.mp4
+*_test*.mp4
+long_test_*.mp4
+*.wav
+*.mp3
+*.aac
+*.ogg
+
+# Documentation that can be regenerated (OPTIONAL - reduces size significantly)
+*_GUIDE.md
+*_ANALYSIS.md
+*_SUMMARY.md
+*_VERIFICATION.md
+*_SOLUTION.md
+*_IMPLEMENTATION.md
+# Keep only essential docs
+!README.md
+!LICENSE
+!CONTRIBUTING.md
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Development artifacts
+.pytest_cache/
+.coverage
+.tox/
+.mypy_cache/
+node_modules/
+
+# Large font files that can be downloaded separately (keep only essential ones)
+fonts/NotoSansTC-*.ttf
+fonts/ARIAL*.TTF
+fonts/ArialCE*.ttf
+fonts/NotoSans*.ttf
+*.ttf
+!fonts/Arial.ttf
+!fonts/Roboto-Regular.ttf
+
+# Video library excluded for deployment (populated via VPS)
+video_library/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.m4v
+*.flv
+*.wmv
+# Keep only essential structure
+!video_library/README.md
+!video_library/tech/.gitkeep
+!video_library/lifestyle/.gitkeep
+!video_library/visual_hooks/.gitkeep
+
+# ESSENTIAL ASSETS PRESERVED FOR VPS DEPLOYMENT:
+# ✅ Core application files - app.py, config.py, services/, routes/
+# ✅ Essential fonts - Arial.ttf, Roboto-*.ttf (core fonts only)
+# ✅ Configuration files - requirements.txt, .env files
+# ✅ Test files - test_crossfade_in_action.py
+# ✅ Setup scripts - setup_video_library.py, quick_setup_gdrive.py
+# ❌ video_library/ - populated separately on VPS for scalability

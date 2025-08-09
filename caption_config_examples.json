@@ -1,0 +1,139 @@
+{
+  "examples": {
+    "basic_large_captions": {
+      "description": "Simple request with larger default captions (font size 48)",
+      "config": {
+        "niche": "your_niche_folder",
+        "speech_text": "Your speech text here",
+        "library_path": "path/to/your/video/library",
+        "captions": true
+      }
+    },
+    
+    "custom_caption_styling": {
+      "description": "Full control over caption appearance",
+      "config": {
+        "niche": "your_niche_folder",
+        "speech_text": "Your speech text here",
+        "library_path": "path/to/your/video/library",
+        "captions": {
+          "enabled": true,
+          "font_size": 64,
+          "style": "word_by_word",
+          "position": "bottom_center",
+          "alignment": "center",
+          "font_family": "Arial",
+          "line_color": "#FFFFFF",
+          "outline_color": "#000000",
+          "outline_width": 3
+        }
+      }
+    },
+    
+    "top_yellow_captions": {
+      "description": "Yellow captions at the top of the video",
+      "config": {
+        "niche": "your_niche_folder",
+        "speech_text": "Your speech text here",
+        "library_path": "path/to/your/video/library",
+        "captions": {
+          "enabled": true,
+          "font_size": 52,
+          "style": "highlight",
+          "position": "top_center",
+          "line_color": "#FFFF00",
+          "outline_color": "#000000",
+          "outline_width": 2
+        }
+      }
+    },
+    
+    "karaoke_style_captions": {
+      "description": "Karaoke-style captions with custom colors",
+      "config": {
+        "niche": "your_niche_folder",
+        "speech_text": "Your speech text here",
+        "library_path": "path/to/your/video/library",
+        "captions": {
+          "enabled": true,
+          "font_size": 48,
+          "style": "karaoke",
+          "position": "bottom_center",
+          "line_color": "#00FF00",
+          "word_color": "#FF0000",
+          "outline_color": "#000000",
+          "outline_width": 2
+        }
+      }
+    },
+    
+    "no_captions": {
+      "description": "Disable captions completely",
+      "config": {
+        "niche": "your_niche_folder",
+        "speech_text": "Your speech text here",
+        "library_path": "path/to/your/video/library",
+        "captions": false
+      }
+    }
+  },
+  
+  "caption_options": {
+    "font_sizes": {
+      "small": "24-32",
+      "medium": "36-48",
+      "large": "52-64",
+      "extra_large": "68+"
+    },
+    
+    "positions": [
+      "top_left", "top_center", "top_right",
+      "middle_left", "middle_center", "middle_right",
+      "bottom_left", "bottom_center", "bottom_right"
+    ],
+    
+    "styles": {
+      "classic": "Traditional subtitle style",
+      "word_by_word": "Highlights each word as spoken (recommended)",
+      "karaoke": "Karaoke-style highlighting",
+      "highlight": "Sequential word highlighting",
+      "underline": "Underlines current word"
+    },
+    
+    "colors": {
+      "white": "#FFFFFF",
+      "black": "#000000",
+      "red": "#FF0000",
+      "green": "#00FF00",
+      "blue": "#0000FF",
+      "yellow": "#FFFF00",
+      "cyan": "#00FFFF",
+      "magenta": "#FF00FF"
+    },
+    
+    "font_families": [
+      "Arial",
+      "Times New Roman",
+      "Helvetica",
+      "Verdana",
+      "Georgia"
+    ]
+  },
+  
+  "transition_improvements": {
+    "description": "The black screen issue between clips has been fixed by changing from stream copy to re-encoding. This ensures smooth transitions but may take slightly longer to process.",
+    "technical_details": {
+      "old_method": "FFmpeg -c copy (stream copy)",
+      "new_method": "FFmpeg -c:v libx264 -c:a aac (re-encoding)",
+      "benefits": [
+        "No more black frames between clips",
+        "Consistent video properties",
+        "Smoother transitions"
+      ],
+      "trade_offs": [
+        "Slightly longer processing time",
+        "Better quality output"
+      ]
+    }
+  }
+}

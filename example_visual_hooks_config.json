@@ -1,0 +1,31 @@
+{
+  "id": "visual_hooks_demo",
+  "niche": "tech",
+  "visual_hook": true,
+  "speech_text": "Welcome to our incredible tech showcase! Today we're diving deep into the most revolutionary innovations that are reshaping our digital world. From artificial intelligence breakthroughs to cutting-edge hardware developments, we'll explore everything you need to know about the future of technology.",
+  "library_path": "video_library",
+  "clip_count": 4,
+  "clip_duration": 10,
+  "voice_settings": {
+    "voice": "default",
+    "speed": 1.0,
+    "pitch": 1.0
+  },
+  "transition_settings": {
+    "type": "crossfade",
+    "duration": 1.5,
+    "easing": "ease_in_out"
+  },
+  "captions": {
+    "enabled": true,
+    "style": "word_by_word",
+    "font_size": 52,
+    "position": "bottom_center",
+    "alignment": "center",
+    "font_family": "Arial",
+    "line_color": "#FFFFFF",
+    "outline_color": "#000000",
+    "outline_width": 3,
+    "bold": true
+  }
+}
